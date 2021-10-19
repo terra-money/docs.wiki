@@ -1,6 +1,6 @@
 The following information provides a set of guidelines for contributing to the Terra Docs repo. Use your best judgment, and, if you see room for improvement, please propose changes to this wiki page.
 
-Contributions come in the form of writing documentation, raising issues, and any other actions that help develop the Terra protocol.
+Contributions come in the form of writing documentation, raising issues, and any other actions that help develop the Terra protocol documentation.
 
 ## Just want to ask a question?
 
@@ -29,12 +29,12 @@ To contribute a doc-change proposal, use the following workflow:
 1. Work on only one change in one pull request.
 1. Follow these conventions:
 
-    - Make your changes adhering to the [Terra Docs Style Guide](https://github.com/terra-money/docs/wiki/Terra-Docs-Style-Guide) and the coding conventions described below. Generally, a commit serves a single purpose and differences should be easy to understand. Do not mix formatting fixes or code moves with actual code changes.
-    - Commit your changes. Write a simple, straightforward commit message. To learn more, see [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/).
-    - Push your changes to your remote fork.
-    - Create a PR on the Terra Docs repository.
-    - Identify the type of PR by adding labels to it. For example, if you're still working on the changes, add the **work-in progress** label. If you are proposing an enhancement, add the **enhancement** label.
-    - Wait for your changes to be reviewed. If you are a maintainer, you can assign your PR to one or more reviewers. If you aren't a maintainer, one of the maintainers will assign a reviewer.
-    - After you receive feedback from a reviewer, make the requested changes, commit them to your branch, and push them to your remote fork again.
+    1. Make your changes adhering to the [Terra Docs Style Guide](https://github.com/terra-money/docs/wiki/Terra-Docs-Style-Guide) and the coding conventions described below. Generally, a commit serves a single purpose and differences should be easy to understand. Do not mix formatting fixes or code moves with actual code changes.
+    1. Commit your changes. Write a simple, straightforward commit message. To learn more, see [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/).
+    1. Push your changes to your remote fork.
+    1. Create a PR on the Terra Docs repository.
+    1. Identify the type of PR by adding labels to it. For example, if you're still working on the changes, add the **work-in-progress** label. If you are proposing an enhancement, add the **enhancement** label.
+    1. Wait for your changes to be reviewed. If you are a maintainer, you can assign your PR to one or more reviewers. If you aren't a maintainer, one of the maintainers will assign a reviewer.
+    1. After you receive feedback from a reviewer, make the requested changes, commit them to your branch, and push them to your remote fork again.
 
 After your PR is approved and validated, and no conflicts exist, it will be merged by a maintainer.
